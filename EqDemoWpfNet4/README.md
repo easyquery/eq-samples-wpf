@@ -11,8 +11,8 @@ Part of [EasyQuery samples for WPF](../README.md).
 | Host | .NET Framework 4.7.2 |
 | UI | WPF |
 | Language | C# |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.Wpf`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFramework6` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.Wpf`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFramework6` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML` |
 | Database | SQL Server Express LocalDB |
 
 ## Prerequisites
